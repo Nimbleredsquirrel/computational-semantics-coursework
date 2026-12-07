@@ -1,6 +1,6 @@
-# Computational Semantics Coursework
+# Computational Semantics Coursework, 2023/2024 academic year, spring
 
-Assignments from a computational semantics course. Three homework notebooks and a literature review.
+Assignments from a computational semantics course, 2023/2024 academic year, spring. Three homework notebooks and a literature review.
 
 ## Notebooks
 
